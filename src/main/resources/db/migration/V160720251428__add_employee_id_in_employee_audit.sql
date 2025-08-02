@@ -1,0 +1,1 @@
+ALTER TABLE employess_audit ADD employee_id BIGINT not null AFTER id;
